@@ -4,6 +4,9 @@ const UNSPLASH_ACCESS_KEY = import.meta.env.VITE_UNSPLASH_KEY;
 const PEXELS_API_KEY = import.meta.env.VITE_PEXELS_KEY;
 const GIPHY_API_KEY = import.meta.env.VITE_GIPHY_KEY;
 
+// 🔍 Debug line (safe here)
+console.log("PEXELS KEY BEING USED:", PEXELS_API_KEY);
+
 export async function fetchPhotos(query, page = 1, perPage = 10) {
   const res = await axios.get("https://api.unsplash.com/search/photos", {
     params: { query, page, per_page: perPage },

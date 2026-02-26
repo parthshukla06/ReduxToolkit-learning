@@ -18,7 +18,7 @@ const SearchBar = () => {
 
   return (
     <div>
-      <form onSubmit={(e) => submitHandler(e)} className="flex items-center justify-center mt-10">
+      <form onSubmit={(e) => submitHandler(e)} className="flex bg-(--c1) items-center justify-center mt-10">
         <input 
         value={text} onChange={(e) => setText(e.target.value)}
         required type="text" placeholder="Search..." className="bg-gray-800 text-white p-2 rounded-lg border border-gray-700 focus:outline-none focus:ring-2 focus:ring-blue-500" />
